@@ -4,11 +4,16 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
+# Builds with Zensical and deploys to GitHub Pages. Pull requests build the
+# site but do not deploy it. See https://github.com/caltechlibrary/workflows
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: caltechlibrary/workflows/.github/actions/build-zensical@v1
-      - uses: caltechlibrary/workflows/.github/actions/deploy-site@v1
+  docs:
+    uses: caltechlibrary/workflows/.github/workflows/docs-zensical.yml@v1
+    with:
+      strict: true
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

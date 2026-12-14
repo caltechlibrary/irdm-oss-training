@@ -1,5 +1,5 @@
 [project]
-site_url = ""
+site_url = "https://software.library.caltech.edu/irdm-oss-training/"
 site_name = "Training NSF Fellows"
 site_description = "Training fellows on open source development, specifically around InvenioRDM"
 site_author = "Vicky Rampin and Tom Morrell"
@@ -20,7 +20,7 @@ nav = [
   { "Help" = "help.md" },
 ]
 
-extra_css = ["assets/css/style.css"]
+# extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
